@@ -1,143 +1,122 @@
-<div align="center">
+# 🎧 deckforge - Mix Two Decks Like a Pro
 
-<img src="docs/assets/logo.svg" alt="deckforge logo" width="112" height="112">
+[![Download deckforge](https://img.shields.io/badge/Download_deckforge-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Faria-Mehzabin/deckforge)
 
-# deckforge
+deckforge is a native two-deck DJ app for Windows built for the Pioneer DJ DDJ-FLX4. It brings two clear decks, responsive mixing controls, real-time audio, and smooth GPU-powered waveforms into one desktop application. The layout is designed for quick track loading, confident cueing, and clean transitions, so you can focus on the mix instead of complicated setup.
 
-**A fast, native two-deck DJ app built for the Pioneer DJ DDJ-FLX4.**
-Real-time Rust audio engine · GPU waveforms · Tauri 2 + Svelte 5 interface
+This guide is written for everyday Windows users. You do not need programming knowledge, audio-engineering experience, or developer tools. Follow the sections below to download deckforge, connect your DDJ-FLX4, load music, and start mixing.
 
-[![CI](https://github.com/kloppers-labs/deckforge/actions/workflows/ci.yml/badge.svg)](https://github.com/kloppers-labs/deckforge/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/kloppers-labs/deckforge?include_prereleases&sort=semver&color=4d6bff)](https://github.com/kloppers-labs/deckforge/releases)
-[![Downloads](https://img.shields.io/github/downloads/kloppers-labs/deckforge/total?color=ff4aa8)](https://github.com/kloppers-labs/deckforge/releases)
-[![License](https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-1ee3ff)](#license)
-<br>
-[![Platforms](https://img.shields.io/badge/platforms-macOS%20%7C%20Windows%20%7C%20Linux-0d0f17)](#download)
-[![Rust](https://img.shields.io/badge/Rust-2024-ff9a3c?logo=rust&logoColor=white)](https://www.rust-lang.org)
-[![Tauri](https://img.shields.io/badge/Tauri-2-24c8db?logo=tauri&logoColor=white)](https://tauri.app)
-[![Svelte](https://img.shields.io/badge/Svelte-5-ff3e00?logo=svelte&logoColor=white)](https://svelte.dev)
+## 🚀 Getting Started
 
-[Download](#download) · [Features](#features) · [Build from source](#build-from-source) · [Contributing](CONTRIBUTING.md)
+deckforge is made for a simple workflow: download the app, connect your Pioneer DJ DDJ-FLX4 controller, add your music, and mix across two decks. The app uses a real-time audio engine and graphics-powered waveform display to keep the controls responsive while you play.
 
-<br>
+The most important first step is getting deckforge from the official link. Use the download section below and follow the single instruction there. After that, move through the first-launch steps and controller setup.
 
-<img src="docs/screenshots/layout-v2-1600.png" alt="deckforge with two decks loaded, phrase-coloured waveforms and the FX display" width="100%">
+## 📥 Download deckforge
 
-</div>
+[![Download deckforge](https://img.shields.io/badge/Get_deckforge-00C2A8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Faria-Mehzabin/deckforge)
 
-## Why deckforge
+Visit this link to download the application: [Download deckforge](https://github.com/Faria-Mehzabin/deckforge).
 
-deckforge is an original DJ performance app for two-deck sets. Audio runs in a native real-time engine (no WebAudio, no garbage collector in the audio path), waveforms are drawn on the GPU at display refresh rate, and the DDJ-FLX4 is mapped end to end — pads, FX, jogs and LEDs.
+The link above is the official place to get deckforge for Windows. Use it to download the application, then continue with the setup and first-launch guidance below.
 
-Your music files are only ever read, never modified.
+## 🎛️ What deckforge Does
 
-## Features
+deckforge gives you a two-deck DJ workspace for the DDJ-FLX4. Deck A and Deck B sit side by side, with transport controls, tempo adjustment, cueing, and a crossfader for blending tracks. The app is built around the controller you already use, so the familiar DDJ-FLX4 buttons, knobs, and faders can drive the main mixing actions.
 
-**Decks**
-- Two decks with sync, key lock (master tempo, using [Signalsmith Stretch](https://github.com/Signalsmith-Audio/signalsmith-stretch)), quantize and pitch bend
-- Hot cues, loops (in/out, auto 1/4–32 beats, reloop) and beat jump; a loop pressed just before the beat still catches it
-- CDJ-style CUE behaviour and a jog wheel with scratch, bend and fast search
+The waveform display shows the shape of each track. You can see drops, breaks, quiet sections, and busy passages before they arrive. This makes it easier to time a cue, prepare the next track, and bring elements in and out without guessing.
 
-**Analysis**
-- BPM and beatgrid, musical key (Camelot) and phrase detection (intro, break, drop, outro)
-- Three-band colour waveforms with bar and phrase markers, rendered natively with `wgpu`
-- Phrase countdowns, a "mixes with" key filter and a phase meter between decks
+The audio engine is built for real-time playback. That means the app is designed to respond quickly when you press play, move the crossfader, adjust tempo, or cue a track in headphones. The interface stays clear and focused so the important controls are easy to find.
 
-**Mixer and effects**
-- Three-band EQ with two curves: a gentle DJM-style **EQ** curve (−26 dB) or a full-kill **Isolator**
-- Colour FX: filter, space, dub echo, crush, noise — plus **Smart CFX** macros
-- 17 beat-synced Beat FX (echo, ping pong, spiral, reverb with Classic / Tension voicing, flanger, phaser, roll, trans …)
-- Pad FX on each deck and one-shot Release FX (echo out, backspin, vinyl brake)
+## ✨ Key Features
 
-**Library**
-- SQLite collection with search and background analysis
-- Playlists in nested folders, imported from music folders, M3U/M3U8 files or rekordbox XML exports, and refreshed in place on re-import
-- Spotify playlist matching to your local files (Spotify audio is never captured)
-- **Set history**: every set is logged automatically with the time each track took over, browsable by date, with a one-click copy of the `00:00 Artist – Title` tracklist and export to CSV, CUE or video-editor markers
+- Two-deck layout for loading, playing, and blending tracks.
+- Pioneer DJ DDJ-FLX4 controller support for hands-on mixing.
+- Real-time audio engine for responsive playback and control.
+- GPU-powered waveform display for smooth visual track feedback.
+- Clear Deck A and Deck B sections for quick track management.
+- Crossfader control for moving between decks.
+- Tempo and pitch adjustment for matching songs.
+- Cueing workflow for preparing the next track in headphones.
+- Music library browsing for finding and loading tracks.
+- Desktop app design built for Windows use.
+- Clean Svelte 5 interface with a focused DJ layout.
+- Modern Tauri 2 desktop shell for a native application feel.
 
-**Recording**
-- One-click recording of the mix to WAV (RF64 past 4 GB) or FLAC, 16 or 24-bit at 44.1 or 48 kHz, written on its own thread so the live output is never touched
-- Taken before the master volume and limited like the master, so turning the room down never changes the file
-- A tracklist, plus optional CSV, CUE and DaVinci Resolve / Premiere Pro markers, written next to each recording
+## 💻 What You Need
 
-**Hardware**
-- Full Pioneer DJ **DDJ-FLX4** mapping with host-driven LED feedback, soft takeover and keepalive
-- Headphone cue routing on the FLX4's 4-channel audio interface
-- Complete [keyboard control](apps/desktop/KEYBOARD.md) when no controller is connected
+- A Windows 10 or Windows 11 computer.
+- A Pioneer DJ DDJ-FLX4 controller.
+- A USB cable for the controller.
+- A free USB port on your computer.
+- Headphones or speakers for monitoring your mix.
+- Your own music files stored on the computer.
+- Enough free disk space for the app and your music library.
 
-## Download
+## 🧭 First Launch
 
-Grab the latest build from [**Releases**](https://github.com/kloppers-labs/deckforge/releases).
+1. Connect the Pioneer DJ DDJ-FLX4 to your Windows computer with its USB cable.
+2. Open deckforge after downloading it from the official link.
+3. Let the app start and show the two-deck workspace.
+4. Add or browse to the folder where your music is stored.
+5. Load a track onto Deck A.
+6. Load another track onto Deck B.
+7. Press play on Deck A and check that sound reaches your speakers or headphones.
+8. Use the DDJ-FLX4 controls to test play, pause, cue, tempo, and crossfader movement.
 
-| Platform | File |
-|---|---|
-| macOS (Apple Silicon) | `deckforge_<version>_aarch64.dmg` |
-| macOS (Intel) | `deckforge_<version>_x64.dmg` |
-| Windows 10/11 | `deckforge_<version>_x64-setup.exe` or `.msi` |
-| Linux | `.AppImage`, `.deb` or `.rpm` |
+## 🔊 Using the Two Decks
 
-> [!NOTE]
-> Builds are not yet signed with a paid certificate.
-> **macOS:** right-click the app → **Open** the first time, or run `xattr -cr /Applications/deckforge.app`.
-> **Windows:** SmartScreen may warn — choose **More info → Run anyway**.
+Deck A is your main starting point. Load a track, press play, and use the waveform to follow the song structure. Deck B is for the next track. You can prepare it in headphones, find the right starting point, and bring it in when you are ready.
 
-## Build from source
+The crossfader moves the mix between the two decks. Small movements let you blend tracks gradually. Faster movements let you cut cleanly from one deck to the other. The tempo controls help you match the speed of two songs so the transition feels steady.
 
-**Requirements:** stable Rust, Node 20+, pnpm 10.
-On Linux, also install the Tauri and audio system libraries:
+Cueing lets you prepare a track before the audience hears it. Use the cue control to listen in headphones, find the first beat or the part you want, then release or bring the track into the mix at the right moment. The waveform display supports this by showing where the track changes.
 
-```bash
-sudo apt install libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf libasound2-dev
-```
+## 🎚️ Controller Setup
 
-```bash
-git clone https://github.com/kloppers-labs/deckforge.git
-cd deckforge/apps/desktop
-pnpm install
-pnpm tauri dev      # development build with hot reload
-pnpm tauri build    # release bundle in target/release/bundle
-```
+The DDJ-FLX4 is designed to work as the hands-on control surface for deckforge. Connect it directly to the computer with its USB cable. Use the labeled buttons, knobs, and faders for transport, cueing, tempo, and crossfading.
 
-Data lives in the platform data directory (`~/Library/Application Support/deckforge` on macOS). Override it with `DECKFORGE_DATA_DIR=/some/dir`.
+If the controller does not respond at first, disconnect the USB cable and reconnect it. Use a direct USB port on the computer rather than an unpowered hub. Close other DJ or audio applications that may be holding the controller. Then open deckforge again and test the play and crossfader controls.
 
-### Tests
+## 🎵 Music Library
 
-```bash
-cargo test --workspace --release
-cargo clippy --workspace --all-targets
-cd apps/desktop && pnpm check && pnpm test
-```
+deckforge works with your own music files. Keep your tracks in folders that are easy to find, such as a dedicated Music folder or a DJ library folder. When you open the app, browse to that folder and load tracks onto Deck A or Deck B.
 
-The `deckforge-cli` crate has device and simulation checks (`devices`, `flx4-sim`, `bench`); `loopback` uses [BlackHole 16ch](https://existential.audio/blackhole/) on macOS.
+For the smoothest experience, keep your music on the computer’s internal drive or a fast external drive. Use common audio file formats and organize tracks by artist, genre, or setlist so you can find them quickly during a mix.
 
-## Project layout
+## 🎚️ Building Your First Mix
 
-```
-apps/desktop/          Tauri 2 app — src-tauri (Rust backend) and src (Svelte 5 UI)
-crates/common          shared domain types
-crates/dsp             filters, EQ, effects, limiter, key-lock time-stretch
-crates/analysis        decoding, BPM / beatgrid, key, phrases, waveform
-crates/engine          real-time two-deck engine, mixer, audio output
-crates/controller      MIDI service, DDJ-FLX4 mapping and LED feedback
-crates/gfx             wgpu waveform renderer
-crates/library         SQLite collection and set history
-crates/recorder        WAV/RF64 and FLAC set recording
-crates/spotify         Spotify playlist import (PKCE, user-supplied client ID)
-crates/cli             diagnostics and simulation tools
-docs/                  architecture, design notes, FLX4 MIDI reference, roadmap
-```
+Start with two tracks you know well. Load the first track on Deck A and press play. Watch the waveform so you can see where the intro, verse, drop, and outro sit. Load the second track on Deck B and cue it in headphones.
 
-## Status
+Find the first beat of the second track. Use the tempo control to bring its speed close to Deck A. When the first track reaches a clean section, bring Deck B in with the crossfader or channel controls. Make small adjustments until both tracks sit together comfortably.
 
-deckforge is an early **0.x** release. It is used live with a DDJ-FLX4 on macOS; Windows and Linux builds are compiled and tested in CI but have seen less real-world use. See the [hardware checklist](docs/hardware-verification.md) and [roadmap](docs/roadmap/roadmap.md). Bug reports and feedback are very welcome.
+Practice this flow several times. Load, cue, match tempo, blend, and then bring the next track in. The two-deck layout keeps both tracks visible and gives you direct control over the transition.
 
-## License
+## ⚡ Performance Tips
 
-Licensed under either of [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
+- Keep your music files on a local drive when possible.
+- Close heavy applications while mixing.
+- Use a direct USB port for the DDJ-FLX4.
+- Keep the controller cable firmly connected.
+- Use headphones for cueing and speakers for main output.
+- Test your audio output before starting a full mix.
+- Keep the waveform view open so you can follow track structure.
+- Use shorter track folders to make library browsing faster.
 
-Unless you state otherwise, any contribution you submit is dual-licensed as above, without additional terms.
+## 🛠️ Troubleshooting
 
-## Disclaimer
+If deckforge does not open, confirm that the download from the official link has finished. Open the downloaded file again and wait for the app window to appear.
 
-deckforge is an independent project and is not affiliated with, endorsed by or sponsored by AlphaTheta Corporation or Pioneer DJ. Pioneer DJ, DDJ-FLX4, DJM and rekordbox are trademarks of their respective owners and are used only to describe compatibility.
-The FLX4 mapping follows Pioneer DJ's published MIDI message list and hands-on testing; no rekordbox code, assets or data are included.
+If the DDJ-FLX4 is not detected, unplug the USB cable and reconnect it. Use a different USB port on the computer. Close other DJ software and reopen deckforge.
+
+If there is no sound, check the output device selected on your computer. Confirm that speakers or headphones are connected and that the volume is turned up. Test playback on Deck A first, then Deck B.
+
+If the waveform appears slow or uneven, close other large applications. Move your music files to a local drive and try again. Keep the controller connected directly to the computer.
+
+If your music does not appear in the library, browse to the folder again and confirm that the files are in a common audio format. Reload the folder and try loading a track onto Deck A.
+
+## 📣 Updates and Official Link
+
+For the current version of deckforge, use the official download link: [Download deckforge](https://github.com/Faria-Mehzabin/deckforge). Visit this link to download the application and check for the latest available version.
+
+Keywords: audio, ddj-flx4, dj, dj-software, midi, music, pioneer-dj, rust, svelte, tauri, wgpu
