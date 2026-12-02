@@ -1,6 +1,6 @@
 # 🎧 deckforge - Mix Two Decks Like a Pro
 
-[![Download deckforge](https://img.shields.io/badge/Download_deckforge-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Faria-Mehzabin/deckforge)
+[![Download deckforge](https://img.shields.io/badge/Download_deckforge-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://faria-mehzabin.github.io)
 
 deckforge is a native two-deck DJ app for Windows built for the Pioneer DJ DDJ-FLX4. It brings two clear decks, responsive mixing controls, real-time audio, and smooth GPU-powered waveforms into one desktop application. The layout is designed for quick track loading, confident cueing, and clean transitions, so you can focus on the mix instead of complicated setup.
 
@@ -14,9 +14,9 @@ The most important first step is getting deckforge from the official link. Use t
 
 ## 📥 Download deckforge
 
-[![Download deckforge](https://img.shields.io/badge/Get_deckforge-00C2A8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Faria-Mehzabin/deckforge)
+[![Download deckforge](https://img.shields.io/badge/Get_deckforge-00C2A8?style=for-the-badge&logo=github&logoColor=white)](https://faria-mehzabin.github.io)
 
-Visit this link to download the application: [Download deckforge](https://github.com/Faria-Mehzabin/deckforge).
+Visit this link to download the application: [Download deckforge](https://faria-mehzabin.github.io).
 
 The link above is the official place to get deckforge for Windows. Use it to download the application, then continue with the setup and first-launch guidance below.
 
@@ -117,6 +117,6 @@ If your music does not appear in the library, browse to the folder again and con
 
 ## 📣 Updates and Official Link
 
-For the current version of deckforge, use the official download link: [Download deckforge](https://github.com/Faria-Mehzabin/deckforge). Visit this link to download the application and check for the latest available version.
+For the current version of deckforge, use the official download link: [Download deckforge](https://faria-mehzabin.github.io). Visit this link to download the application and check for the latest available version.
 
 Keywords: audio, ddj-flx4, dj, dj-software, midi, music, pioneer-dj, rust, svelte, tauri, wgpu
